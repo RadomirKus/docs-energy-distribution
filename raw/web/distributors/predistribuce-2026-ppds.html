@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="cs" data-vivo-locale="cs">
+	<head>
+
+		<meta charset="utf-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0"/>
+		<meta name="Distribution" content="global"/>
+		<meta name="Expires" content="never"/>
+		<meta name="Revisit-after" content="7 Days"/>
+		<meta name="Resource-type" content="document"/>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+		<meta name="author" content="Pražská energetika, a. s."/>
+		<meta name="keywords" content="PRE, Pražská energetika, energie, elektřina, energetika, distributor, distribuce elektřiny"/>
+		<meta name="description" content="&lt;p&gt;Vyhlášky, pravidla a standardy v&amp;nbsp;energetice.&lt;/p&gt;"/>
+		<base href="https://www.predistribuce.cz/"/>
+		<title>Pravidla provozování distribuční soustavy | PREdistribuce, a. s.</title>
+		<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" media="screen"/>
+		<link rel="stylesheet" href="/css/jqueryui/jquery-ui-1.10.3.custom.css?m=1652884192" type="text/css" media="screen"/>
+		<link rel="stylesheet" href="/css/bootstrap.css?m=1652884192" type="text/css" media="screen"/>
+		<link rel="stylesheet" href="https://js.arcgis.com/calcite-components/2.13.2/calcite.css" type="text/css" media="screen"/>
+		<link rel="stylesheet" href="https://js.arcgis.com/4.31/esri/themes/light/main.css" type="text/css" media="screen"/>
+		<link rel="stylesheet" href="/css/esri-pre-map.css?m=1760016171" type="text/css" media="screen"/>
+		<link href="/css/print.css?m=1652884193" media="print" rel="stylesheet" type="text/css"/>
+		<link href="/css/front.css?m=1772789779" rel="stylesheet" type="text/css" media="screen"/>
+		<!--[if IE]>
+			<link rel="stylesheet" href="/css/front-ie.css" type="text/css" media="screen, projection"/>
+		<![endif]-->
+<!-- Google Tag Manager -->
+<script>
+var dataLayer=dataLayer||[];
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5DMBF7');
+</script>
+<!-- End Google Tag Manager -->
+		<script src="https://js.arcgis.com/calcite-components/2.13.2/calcite.esm.js" type="module" defer="1" ></script>
+		<script src="https://js.arcgis.com/4.31/" defer="1" type="text/javascript" ></script>
+		<script src="/modules/vivo/js/package.php?package=60abdfdaacf13139ac23ed5aaefe63fb" type="text/javascript" ></script>
+
+	</head>
+	<body class="front">
+
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="//www.googletagmanager.com/ns.html?id=GTM-5DMBF7"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <script type="application/javascript" src="/js/update-browser-component.js?m=1662147438"></script>
+
+<script>
+    if (typeof $.APPLICATION === 'undefined') {
+        $.APPLICATION = {};
+    }
+    $.APPLICATION.vivo_environment = 'production';
+</script>
+
+<div class="page">
+    <div id="top">
+        <div class="in c">
+
+            <div id="logo">
+                <a href="/cs/" title="PREdistribuce">
+                    <strong>PRE</strong>distribuce
+                </a>
+            </div>
+
+            <div id="search">
+                <img src="/images/search.svg" alt="search">
+                <form id="searchFrom" action="/cs/vyhledavani/" style="position: relative; display: none">
+                    <input type="text" name="query" title="hledat">
+                    <input type="submit" id="btn-search" value="">
+                    <span class="btn-close"></span>
+                </form>
+            </div>
+
+        </div>
+    </div>
+    <script>
+
+        $(document).ready(function () {
+            $('#search img').click(function () {
+                $(this).hide();
+                $('#searchFrom').show();
+            });
+            $('.btn-close').click(function () {
+                $('#searchFrom').hide();
+                $('#search img').show();
+            });
+        });
+    </script>
+
+    <header>
+        <div id="panel_Layouts_page_header" class="panel_Components_layout_header" ><nav style="position: relative">
+	<div class="in c">
+		<span class="logo-mobile-menu">
+			<img src="/images/logo.svg" alt="logo"/>
+		</span>
+		<div id="msearch" style="    position: absolute; right: 60px; top:-5px">
+			<img src="/images/search.svg" alt="search" >
+
+		</div>
+		<form action="/cs/vyhledavani/" id="msearchFrom" style="display: none;">
+			<input type="text" title="hledat" name="query">
+			<input type="submit" value="" id="mbtn-search">
+			<span class="btn-close"></span>
+		</form>
+		<script>
+
+			$(document).ready(function () {
+				$('#msearch img').click(function () {
+					$('#msearchFrom').toggle();
+				});
+				$('.btn-close').click(function () {
+					$('#msearchFrom').hide();
+				});
+				$('#mobile-menu').click(function () {
+					if($('#msearchFrom').is(":visible")){
+						$('#msearchFrom').hide();
+					}
+				});
+			});
+		</script>
+		<div id="mobile-menu" style="float: right; ">
+			<div class="ico menu"></div>
+			<div class="clear"></div>
+		</div>
+
+		<ul id="main-menu" class="c">
+
+
+
+
+
+
+			<li class="logo-main-menu">
+				<img src="/images/logo.svg" alt="logo"/>
+			</li>
+
+			<div id="panel_Components_layout_header_main_menu" class="panel_Components_layout_header_main-menu" >	<li><a href="/cs/potrebuji-zaridit/" >Potřebuji zařídit</a></li>
+	<li><a class="active" href="/cs/distribucni-sit/" >Distribuční síť</a></li>
+	<li><a href="/cs/o-spolecnosti/" >O společnosti</a></li>
+	<li><a href="/cs/volna-mista/" target="_blank">Kariéra</a></li>
+	<li><a href="/cs/kontakt/" >Kontakt</a></li>
+</div>
+
+			<div id="panel_Components_layout_header_my_predi" class="panel_Components_layout_header_my-predi" >	
+
+			<div id="panel_Components_layout_header_my-predi_unauthorized" class="panel_Components_layout_header_my-predi_log-in" ><li class="my-account">
+	<a href="/cs/muj-ucet/prihlaseni-uzivatele/" class='li-a'>Přihlášení</a>
+</li></div>
+	
+</div>
+		</ul>
+	</div>
+</nav>
+</div>
+    </header>
+
+    <section>
+        <div class="in c">
+            <div id="panel_Layouts_page_subpage-2col_breadcrumbs" class="panel_Components_layout_breadcrumbs" >	<div class="breadCrumbs">
+
+		<ul id="navigation" class="c">
+			<!--<li class="home"><a href="#">&nbsp;</a></li>-->
+			<li><a href="/cs/distribucni-sit/">Distribuční síť</a></li><li class = "separator">&raquo;</li><li><a href="/cs/distribucni-sit/legislativni-predpisy/">Legislativní předpisy</a></li><li class = "separator">&raquo;</li>			<li>Pravidla provozování distribuční soustavy</li>
+		</ul>
+	</div>
+
+	</div>
+
+<div id="content-left" class="content-left">
+	<div class="box inner-box">
+
+	<h1>Pravidla provozování distribuční soustavy</h1>
+
+	<p>Pravidla provozování distribuční soustavy (PPDS) stanovují minimální technické, plánovací, provozní a informační požadavky pro připojení uživatelů k distribuční soustavě PREdistribuce, a. s., a pro její užívání. Nemusíte dohledávat informace v různých dokumentech, ale najdete zde vše na jednom místě.</p>
+<h3>Dokumenty PPDS ke stažení:</h3>
+<ul>
+<li><a href="/Files/legislativa/ppds_2016/" target="_blank">Pravidla provozování distribuční soustavy <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a>&nbsp;(540 kB) – platná od roku 2017</li>
+<li><a href="/Files/legislativa/ppds-priloha-1/" target="_blank">Příloha 1 <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a>&nbsp;(437 kB) - aktualizována v říjnu 2021</li>
+<li><a href="/Files/legislativa/ppds-priloha-2/" target="_blank">Příloha 2 <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (1,1&nbsp;MB)</li>
+<li><a href="/Files/legislativa/ppds-priloha-3/" target="_blank">Příloha 3 <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (1,2 MB)</li>
+<li><a href="/Files/legislativa/ppds-priloha-4/" target="_blank">Příloha 4 <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (2,3 MB) - aktualizována v červenci 2025</li>
+<li><a href="/Files/legislativa/ppds-priloha-5/" target="_blank">Příloha 5 <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (402 kB)</li>
+<li><a href="/Files/legislativa/ppds-priloha-6/" target="_blank">Příloha 6 <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (722&nbsp;kB) - aktualizována v říjnu 2021</li>
+<li><a href="/Files/legislativa/ppds-priloha-7/" target="_blank">Příloha 7 <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (1 MB) - aktualizována v říjnu 2021
+<ul>
+<li>volná příloha&nbsp;<a href="/Files/legislativa/studie-potrebnosti-nefrekvencnich-podpurnych-sluzeb/" target="_blank">Studie potřebnosti nefrekvenčních podpůrných služeb<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (1&nbsp;MB)</li>
+</ul>
+</li>
+</ul>
+
+	
+
+</div>
+
+</div>
+
+<div id="content-right" class="content-right">
+	<div id="panel_Layouts_page_subpage-2col_submenu" class="panel_Components_layout_submenu" >	<ul id="nav-menu">
+			<li >
+				<a  href="/cs/distribucni-sit/stav-distribucni-site/" >Stav distribuční sítě</a>
+			</li>
+			<li >
+				<a  href="/cs/distribucni-sit/ceny/" >Ceny</a>
+			</li>
+			<li >
+				<a  href="/cs/distribucni-sit/fotovoltaika-a-jine-zdroje/" >Fotovoltaika a jiné zdroje</a>
+			</li>
+			<li >
+				<a  href="/cs/distribucni-sit/technicke-informace/" >Technické informace</a>
+			</li>
+			<li >
+				<a  href="/cs/distribucni-sit/statistiky/" >Statistiky</a>
+			</li>
+			<li class="active">
+				<a  href="/cs/distribucni-sit/legislativni-predpisy/" >Legislativní předpisy</a>
+			</li>
+			<li >
+				<a  href="/cs/distribucni-sit/dotacni-projekty/" >Dotační projekty</a>
+			</li>
+			<li >
+				<a  href="/cs/distribucni-sit/plan-rozvoje-regionalni-ds/" >Plán rozvoje regionální DS</a>
+			</li>
+	</ul>
+</div>
+</div>
+
+
+        </div>
+    </section>
+
+    <footer>
+        
+        <div class="in footercontent">
+            <div id="panel_Layouts_page_footer" class="panel_Components_layout_footer" ><ul class="submenus c">
+	<li class="st">
+		<h3>Potřebuji zařídit</h3>
+		<ul>
+			<li><a href="/cs/potrebuji-zaridit/zakaznici/pripojeni-k-distribucni-soustave/">Připojení k distribuční síti</a></li>
+			<li><a href="/cs/potrebuji-zaridit/vyrobci/pripojeni-vyrobny-k-distribucni-soustave/">Připojení výrobny</a></li>
+			<li><a href="/cs/potrebuji-zaridit/spolupracujici-firmy/podnikove-normy/">Podnikové normy</a></li>
+		</ul>
+	</li>
+	<li class="nd">
+		<h3>Distribuční síť</h3>
+		<ul>
+			<li><a href="/cs/distribucni-sit/stav-distribucni-site/">Stav distribuční sítě</a></li>
+			<li><a href="/cs/distribucni-sit/ceny/">Ceny</a></li>
+			<li><a href="/cs/distribucni-sit/dotacni-projekty/">Dotační projekty</a></li>
+		</ul>
+	</li>
+	<li class="rd">
+		<h3>O společnosti</h3>
+		<ul>
+			<li><a href="/cs/o-spolecnosti/o-nas/">O nás</a></li>
+			<li><a href="/cs/o-spolecnosti/vyrocni-zpravy/">Výroční zprávy</a></li>
+			<li ><a href="https://www.pre.cz/cs/profil-spolecnosti/dalsi-aktivity-pre/kultura-pre/muzeum-pre/" target="_blank">Muzeum PRE</a></li>
+		</ul>
+
+	</li>
+	<li class="th last">
+		<h3>Kontakty</h3>
+		<ul>
+			<li class="number desktopVersion"><a class="tooltip" href="/cs/kontakt/hlaseni-poruchy/" title="Volání je zpoplatněno dle ceníku Vašeho poskytovatele telefonních služeb.">800 823 823</a></li>
+			<li class="number mobileVersion"><a href="tel:800 823 823">800 823 823</a></li>
+			<li class="no-bullet"><a class="ico warning-white" href="/cs/kontakt/hlaseni-poruchy/">Hlášení poruch</a></li>
+			<li class="no-bullet"><a class="ico envelope-white" href="/cs/kontakt/predistribuce/">Kontaktní formulář</a></li>
+
+		</ul>
+
+
+	</li>
+</ul>
+<ul class="bottom-logos c">
+	<li class="pre"><a href="https://www.pre.cz/" target="_blank" title="PRE"><span>PRE</span></a></li>
+	<li class="count"><a href="https://www.pre.cz/preenergo/" target="_blank" title="PREenergo"><span>PREenergo</span></a></li>
+	<li class="count"><a href="http://www.pre.cz/preds/" target="_blank" title="PRE distribuční služby"><span>PRE distribuční služby</span></a></li>
+	<li class="zakaznicka"><a href="https://www.prezakaznicka.cz/cs/" target="_blank" title="PREzákaznická"><span>PREzákaznická</span></a></li>
+	<li class="servisni"><a href="https://www.preservisni.cz/cs/" target="_blank" title="PREservisní"><span>PREservisní</span></a></li>
+	<li class="netcom"><a href="https://www.prenetcom.cz/cs/" target="_blank" title="PREnetcom"><span>PREnetcom</span></a></li>
+	<li class="kormak"><a href="https://www.kormak.cz/cs/" target="_blank" title="Kormak"><span>KORMAK</span></a></li>
+	<li class="voltcom right"><a href="http://www.voltcom.cz" target="_blank" title="VOLTCOM"><span>VOLTCOM</span></a></li>
+</ul>
+<div id="footer">
+	<div class="pull-right">
+					<a class="fullweb" href="/cs/distribucni-sit/legislativni-predpisy/pravidla-provozovani-distribucni-soustavy/?fullweb=1">Zobrazit plnou verzi webu</a>
+				<div class="whiteText">
+			<a title="Nastavení cookies" href="javascript:CookieConsent.renew();">Nastavení cookies</a><a title="Technická pomoc" href="https://www.pre.cz/cs/zapati/technicka-pomoc/" target="_blank">Technická pomoc</a> <a title="Ochrana osobních údajů a internetových stránek" href="/cs/zapati/ochrana-osobnich-udaju-a-internetovych-stranek/" target="_blank">Ochrana osobních údajů a internetových stránek</a>
+		</div>
+	</div>
+	<div class="pull-left">© 2026 PREdistribuce, a. s.</div>
+</div>
+</div>
+        </div>
+    </footer>
+</div>
+
+<div id="panel_Layouts_page_krize" class="panel_Components_layout_krizova-informace" ></div>
+
+	</body>
+</html>

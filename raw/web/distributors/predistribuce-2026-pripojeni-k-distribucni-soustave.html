@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="cs" data-vivo-locale="cs">
+	<head>
+
+		<meta charset="utf-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0"/>
+		<meta name="Distribution" content="global"/>
+		<meta name="Expires" content="never"/>
+		<meta name="Revisit-after" content="7 Days"/>
+		<meta name="Resource-type" content="document"/>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+		<meta name="author" content="Pražská energetika, a. s."/>
+		<meta name="keywords" content="PRE, Pražská energetika, energie, elektřina, energetika, distributor, distribuce elektřiny"/>
+		<meta name="description" content="&lt;p&gt;Jak postupovat při připojení nového odběrného místa.&lt;/p&gt;"/>
+		<base href="https://www.predistribuce.cz/"/>
+		<title>Připojení k distribuční soustavě | PREdistribuce, a. s.</title>
+		<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" media="screen"/>
+		<link rel="stylesheet" href="/css/jqueryui/jquery-ui-1.10.3.custom.css?m=1652884192" type="text/css" media="screen"/>
+		<link rel="stylesheet" href="/css/bootstrap.css?m=1652884192" type="text/css" media="screen"/>
+		<link rel="stylesheet" href="https://js.arcgis.com/calcite-components/2.13.2/calcite.css" type="text/css" media="screen"/>
+		<link rel="stylesheet" href="https://js.arcgis.com/4.31/esri/themes/light/main.css" type="text/css" media="screen"/>
+		<link rel="stylesheet" href="/css/esri-pre-map.css?m=1760016171" type="text/css" media="screen"/>
+		<link href="/css/print.css?m=1652884193" media="print" rel="stylesheet" type="text/css"/>
+		<link href="/css/front.css?m=1772789779" rel="stylesheet" type="text/css" media="screen"/>
+		<!--[if IE]>
+			<link rel="stylesheet" href="/css/front-ie.css" type="text/css" media="screen, projection"/>
+		<![endif]-->
+<!-- Google Tag Manager -->
+<script>
+var dataLayer=dataLayer||[];
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5DMBF7');
+</script>
+<!-- End Google Tag Manager -->
+		<script src="https://js.arcgis.com/calcite-components/2.13.2/calcite.esm.js" type="module" defer="1" ></script>
+		<script src="https://js.arcgis.com/4.31/" defer="1" type="text/javascript" ></script>
+		<script src="/modules/vivo/js/package.php?package=60abdfdaacf13139ac23ed5aaefe63fb" type="text/javascript" ></script>
+
+	</head>
+	<body class="front">
+
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="//www.googletagmanager.com/ns.html?id=GTM-5DMBF7"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <script type="application/javascript" src="/js/update-browser-component.js?m=1662147438"></script>
+
+<script>
+    if (typeof $.APPLICATION === 'undefined') {
+        $.APPLICATION = {};
+    }
+    $.APPLICATION.vivo_environment = 'production';
+</script>
+
+<div class="page">
+    <div id="top">
+        <div class="in c">
+
+            <div id="logo">
+                <a href="/cs/" title="PREdistribuce">
+                    <strong>PRE</strong>distribuce
+                </a>
+            </div>
+
+            <div id="search">
+                <img src="/images/search.svg" alt="search">
+                <form id="searchFrom" action="/cs/vyhledavani/" style="position: relative; display: none">
+                    <input type="text" name="query" title="hledat">
+                    <input type="submit" id="btn-search" value="">
+                    <span class="btn-close"></span>
+                </form>
+            </div>
+
+        </div>
+    </div>
+    <script>
+
+        $(document).ready(function () {
+            $('#search img').click(function () {
+                $(this).hide();
+                $('#searchFrom').show();
+            });
+            $('.btn-close').click(function () {
+                $('#searchFrom').hide();
+                $('#search img').show();
+            });
+        });
+    </script>
+
+    <header>
+        <div id="panel_Layouts_page_header" class="panel_Components_layout_header" ><nav style="position: relative">
+	<div class="in c">
+		<span class="logo-mobile-menu">
+			<img src="/images/logo.svg" alt="logo"/>
+		</span>
+		<div id="msearch" style="    position: absolute; right: 60px; top:-5px">
+			<img src="/images/search.svg" alt="search" >
+
+		</div>
+		<form action="/cs/vyhledavani/" id="msearchFrom" style="display: none;">
+			<input type="text" title="hledat" name="query">
+			<input type="submit" value="" id="mbtn-search">
+			<span class="btn-close"></span>
+		</form>
+		<script>
+
+			$(document).ready(function () {
+				$('#msearch img').click(function () {
+					$('#msearchFrom').toggle();
+				});
+				$('.btn-close').click(function () {
+					$('#msearchFrom').hide();
+				});
+				$('#mobile-menu').click(function () {
+					if($('#msearchFrom').is(":visible")){
+						$('#msearchFrom').hide();
+					}
+				});
+			});
+		</script>
+		<div id="mobile-menu" style="float: right; ">
+			<div class="ico menu"></div>
+			<div class="clear"></div>
+		</div>
+
+		<ul id="main-menu" class="c">
+
+
+
+
+
+
+			<li class="logo-main-menu">
+				<img src="/images/logo.svg" alt="logo"/>
+			</li>
+
+			<div id="panel_Components_layout_header_main_menu" class="panel_Components_layout_header_main-menu" >	<li><a class="active" href="/cs/potrebuji-zaridit/" >Potřebuji zařídit</a></li>
+	<li><a href="/cs/distribucni-sit/" >Distribuční síť</a></li>
+	<li><a href="/cs/o-spolecnosti/" >O společnosti</a></li>
+	<li><a href="/cs/volna-mista/" target="_blank">Kariéra</a></li>
+	<li><a href="/cs/kontakt/" >Kontakt</a></li>
+</div>
+
+			<div id="panel_Components_layout_header_my_predi" class="panel_Components_layout_header_my-predi" >	
+
+			<div id="panel_Components_layout_header_my-predi_unauthorized" class="panel_Components_layout_header_my-predi_log-in" ><li class="my-account">
+	<a href="/cs/muj-ucet/prihlaseni-uzivatele/" class='li-a'>Přihlášení</a>
+</li></div>
+	
+</div>
+		</ul>
+	</div>
+</nav>
+</div>
+    </header>
+
+    <section>
+        <div class="in c">
+            <div id="panel_Layouts_page_subpage-2col_breadcrumbs" class="panel_Components_layout_breadcrumbs" >	<div class="breadCrumbs">
+
+		<ul id="navigation" class="c">
+			<!--<li class="home"><a href="#">&nbsp;</a></li>-->
+			<li><a href="/cs/potrebuji-zaridit/">Potřebuji zařídit</a></li><li class = "separator">&raquo;</li><li><a href="/cs/potrebuji-zaridit/zakaznici/">Zákazníci</a></li><li class = "separator">&raquo;</li>			<li>Připojení k distribuční soustavě</li>
+		</ul>
+	</div>
+
+	</div>
+
+<div id="content-left" class="content-left">
+	<div class="box inner-box">
+
+	<h1>Připojení k distribuční soustavě</h1>
+
+	<p>Zařízení k distribuční soustavě připojujeme na základě Smlouvy o připojení. Lhůta pro její uzavření se liší v závislosti na hladině napětí, ze které budete připojeni.&nbsp;Způsob připojení, určení napěťové hladiny, ze které budete připojeni, stanovuje PREdistribuce.&nbsp;</p>
+<h2>Jak se připojit k distribuční soustavě?</h2>	<dl class="overviewExpandable">
+							<dt><strong>Nové připojení NN</strong></dt>
+			<dd><table>
+<tbody>
+<tr>
+<td>Potřebujete-li zjistit, zda se v místě vaší stavby nachází distribuční síť PREdistribuce, a. s., doporučujeme elektronicky zažádat o základní <a href="/cs/potrebuji-zaridit/zakaznici/informace-o-existenci-siti/">informace o existenci sítí</a>.<br /> Jste-li ve fázi plánování stavby a nejste si jisti se všemi potřebnými náležitostmi, můžete se poradit s oddělením&nbsp;<a href="/cs/kontakt/predistribuce/rozvoj-a-obnova-vnnn">Rozvoj a obnova sítí</a>&nbsp;v jeho konzultačních hodinách.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Pro připojení jednoho odběrného místa vyplňte&nbsp;<a href="/Files/nn/f2-zadost-o-pripojeni/" target="_blank">Žádost o připojení z distribuční sítě PREdistribuce, a. s., na hladině NN <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a>(544 kB).</li>
+<li>Vyplněný formulář odevzdejte nebo zašlete spolu s níže uvedeným plánkem na&nbsp;<a href="/cs/kontakt/predistribuce/zakaznicke-centrum-pre/">Zákaznické centrum PRE</a>.
+<ul>
+<li>Situační plánek umístění objektu v měřítku 1 : 500 nebo 1 : 1000, obsahující názorné a jednoznačné umístění pozemku, tj.: s katastrálními čísly pozemků a názvy minimálně dvou sousedních ulic nebo uvedením čísla popisného sousedních objektů</li>
+</ul>
+</li>
+<li>Vaši žádost posoudíme a vyjádříme se na základě existence rozvodného zařízení:<ol>
+<li><b>V dané lokalitě již existuje rozvodné zařízení a není třeba nic budovat</b>
+<ul>
+<li>Do 30 dní vám zašleme <em>Smlouvu o připojení</em>.<br />Ve Smlouvě o připojení je uveden váš měrný podíl na nákladech spojených s připojením a zajištěním požadovaného příkonu. Zaslaná Smlouva o připojení k distribuční síti je platná 12 měsíců.</li>
+</ul>
+</li>
+<li><b>V dané lokalitě je třeba nové rozvodné zařízení vybudovat</b>
+<ul>
+<li>Do 30 dnů vám zašleme <em>Podmínky připojení</em> nebo návrh <em>Smlouvy o smlouvě budoucí o připojení</em>.<br /> Podmínky připojení se stanovují v případě většího rozsahu nově budovaného zařízení PREdistribuce. V případě návrhu smlouvy je ve Smlouvě o smlouvě budoucí o připojení uveden měrný podíl na nákladech spojených s připojením a zajištěním požadovaného příkonu, návrh termínů připojení a další vzájemné koordinace. Platnost tohoto návrhu Smlouvy o smlouvě budoucí o připojení je 90 dní.</li>
+<li>Poté, co svým podpisem potvrdíte souhlas s podmínkami uvedenými v tomto návrhu, zašlete nám je zpět a uhradíte zálohu (50 % podílu na oprávněných nákladech), zahájíme práce na příslušných úpravách sítě.</li>
+<li>Po realizaci stavby, nejpozději do 90 dnů, obdržíte Smlouvu o připojení s předepsaným zbývajícím podílem za připojení a zajištění příkonu, revizí naší části připojení a dalšími nutnými podklady. Poplatky za příkon stanovuje vyhl. č. 16/2016 Sb.</li>
+</ul>
+</li>
+</ol></li>
+<li>Až obdržíte Smlouvu o připojení, obraťte se na <a href="/cs/kontakt/elektroinstalacni-firmy/">revizního technika</a>, který zkontroluje a v případě potřeby zajistí technickou způsobilost vašeho odběrného místa (elektroměrového rozváděče). Technik vám pro nás vystaví (na originálním formuláři)&nbsp;<a href="/Files/nn/f3-podklady-pro-uzavreni-smlouvy/" target="_blank">Podklady pro uzavření smlouvy na hladině NN <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (595 kB). Tyto podklady jsou platné 3 měsíce.</li>
+<li>Navštivte <a href="/cs/kontakt/predistribuce/zakaznicke-centrum-pre/">Zákaznické centrum PRE</a>, kde s vámi uzavřeme následné smlouvy nebo kontaktujte vašeho dodavatele elektřiny.</li>
+</ul></dd>
+							<dt><strong>Nové připojení VN</strong></dt>
+			<dd><table>
+<tbody>
+<tr>
+<td>Potřebujete-li zjistit, zda se v místě vaší stavby nachází distribuční síť PREdistribuce, a. s., doporučujeme elektronicky zažádat o základní <a href="/cs/potrebuji-zaridit/zakaznici/informace-o-existenci-siti/">informace o existenci sítí</a>.<br /> Jste-li ve fázi plánování stavby a nejste si jisti se všemi potřebnými náležitostmi, můžete se poradit s oddělením&nbsp;<a href="/cs/kontakt/predistribuce/rozvoj-a-obnova-vnnn">Rozvoj a obnova sítí</a>&nbsp;v jeho konzultačních hodinách.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Vyplňte&nbsp;<a href="/Files/vn/f7-zadost-o-pripojeni-vn/" target="_blank">Žádost o připojení z distribuční sítě PREdistribuce, a. s., na hladině VN <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (551&nbsp;kB).</li>
+<li>Vyplněný formulář odevzdejte nebo zašlete spolu s níže uvedenými podklady na oddělení&nbsp;<a href="/cs/kontakt/predistribuce/pristup-k-siti/">Přístup k síti</a> nebo&nbsp;<a href="/cs/kontakt/predistribuce/zakaznicke-centrum-pre/">Zákaznické centrum PRE</a>.
+<ul>
+<li>Situační plánek umístění objektu v měřítku 1 : 500 nebo 1 : 1000, obsahující názorné a jednoznačné umístění pozemku, tj.: s katastrálními čísly pozemků a názvy minimálně dvou sousedních ulic nebo uvedením čísla popisného sousedních objektů.</li>
+<li>Pokud připojované zařízení obsahuje náhradní zdroj, je třeba doložit také&nbsp;<a href="/Files/vn/dotaznik-o-pripojeni-nze/" target="_blank">Dotazník o připojení náhradního zdroje elektřiny <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (118 kB).</li>
+</ul>
+</li>
+<li>Do 60 dnů vám zašleme <em>Podmínky připojení</em> nebo návrh <em>Smlouvy o smlouvě budoucí o připojení</em>.<br /> Podmínky připojení stanovují rozsah nově budovaného zařízení PREdistribuce. Ve Smlouvě o smlouvě budoucí o připojení je uveden váš měrný podíl na nákladech spojených s připojením a zajištěním požadovaného příkonu, návrh termínů připojení a další vzájemné koordinace. Platnost tohoto návrhu Smlouvy o smlouvě budoucí o připojení je 90 dní.</li>
+<li>Poté, co svým podpisem potvrdíte souhlas s podmínkami uvedenými v tomto návrhu a zašlete nám je zpět, uhradíte zálohu (50 % podílu na oprávněných nákladech), zahájíme práce na příslušných úpravách sítě. Celková částka podílu na oprávněných nákladech musí být uhrazena nejpozději po realizaci stavby.</li>
+<li>Před uvedením zařízení do provozu se obraťte na oddělení&nbsp;<a href="/cs/kontakt/predistribuce/pristup-k-siti/">Přístup k síti</a>. Předložte zde vyplněný formulář&nbsp;<a href="/Files/vn/podklad-pro-uzavreni-smlouvy-vn/" target="_blank">Podklad k uzavření smlouvy o připojení a smlouvy o distribuci <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (595&nbsp;kB) a platnou revizní zprávu na VN část technologického zařízení oprávněného zákazníka. Poté s vámi uzavřeme <em>Smlouvu o připojení</em>.</li>
+</ul></dd>
+							<dt><strong>Připojení výrobny</strong></dt>
+			<dd><p><span>V případě řešení připojení výrobny, najdete potřebné informace zde:</span></p>
+<p></p>
+<p><a class=" button" href="/cs/potrebuji-zaridit/vyrobci/pripojeni-vyrobny-k-distribucni-soustave/">Připojení výrobny</a></p></dd>
+							<dt><strong>Hromadné připojení</strong></dt>
+			<dd><table>
+<tbody>
+<tr>
+<td>Potřebujete-li zjistit, zda se v místě vaší stavby nachází distribuční síť PREdistribuce, a. s., doporučujeme elektronicky zažádat o základní <a href="/cs/potrebuji-zaridit/zakaznici/informace-o-existenci-siti/">informace o existenci sítí</a>.<br /> Jste-li ve fázi plánování stavby a nejste si jisti se všemi potřebnými náležitostmi, můžete se poradit s oddělením&nbsp;<a href="/cs/kontakt/predistribuce/rozvoj-a-obnova-vnnn">Rozvoj a obnova sítí</a>&nbsp;v jeho konzultačních hodinách.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Pro připojení více odběrných míst vyplňte&nbsp;<a href="/Files/nn/f1-zadost-o-pripojeni-lokalita/">Žádost o připojení z distribuční sítě PREdistribuce, a. s., na hladině NN - lokalita<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a>(544 kB).</li>
+<li>Vyplněný formulář odevzdejte nebo zašlete spolu s níže uvedeným plánkem na&nbsp;<a href="/cs/kontakt/predistribuce/zakaznicke-centrum-pre/">Zákaznické centrum PRE</a>.
+<ul>
+<li>Situační plánek umístění objektu v měřítku 1 : 500 nebo 1 : 1000, obsahující názorné a jednoznačné umístění pozemku, tj.: s katastrálními čísly pozemků a názvy minimálně dvou sousedních ulic nebo uvedením čísla popisného sousedních objektů</li>
+</ul>
+</li>
+<li>Vaši žádost posoudíme a vyjádříme se na základě existence rozvodného zařízení:<ol>
+<li><b>V dané lokalitě již existuje rozvodné zařízení a není třeba nic budovat</b>
+<ul>
+<li>Do 30 dní vám zašleme <em>Smlouvu o připojení</em>.<br />Ve Smlouvě o připojení je uveden váš měrný podíl na nákladech spojených s připojením a zajištěním požadovaného příkonu. Zaslaná Smlouva o připojení k distribuční síti je platná 12 měsíců.</li>
+</ul>
+</li>
+<li><b>V dané lokalitě je třeba nové rozvodné zařízení vybudovat</b>
+<ul>
+<li>Do 30 dnů vám zašleme <em>Podmínky připojení</em> nebo návrh <em>Smlouvy o smlouvě budoucí o připojení</em>.<br /> Podmínky připojení se stanovují v případě většího rozsahu nově budovaného zařízení PREdistribuce. V případě návrhu smlouvy je ve Smlouvě o smlouvě budoucí o připojení uveden měrný podíl na nákladech spojených s připojením a zajištěním požadovaného příkonu, návrh termínů připojení a další vzájemné koordinace. Platnost tohoto návrhu Smlouvy o smlouvě budoucí o připojení je 90 dní.</li>
+<li>Poté, co svým podpisem potvrdíte souhlas s podmínkami uvedenými v tomto návrhu, zašlete nám je zpět a uhradíte zálohu (50 % podílu na oprávněných nákladech), zahájíme práce na příslušných úpravách sítě.</li>
+<li>Po realizaci stavby, nejpozději do 90 dnů, obdržíte Smlouvu o připojení s předepsaným zbývajícím podílem za připojení a zajištění příkonu, revizí naší části připojení a dalšími nutnými podklady. Poplatky za příkon stanovuje vyhl. č. 16/2016 Sb.</li>
+</ul>
+</li>
+</ol></li>
+<li>Až obdržíte Smlouvu o připojení, obraťte se na <a href="/cs/kontakt/elektroinstalacni-firmy/">revizního technika</a>, který zkontroluje a v případě potřeby zajistí technickou způsobilost vašeho odběrného místa (elektroměrového rozváděče). Technik vám pro nás vystaví (na originálním formuláři)&nbsp;<a href="/Files/nn/f3-podklady-pro-uzavreni-smlouvy/" target="_blank">Podklady pro uzavření smlouvy na hladině NN <img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (595 kB). Tyto podklady jsou platné 3 měsíce.</li>
+<li>Navštivte <a href="/cs/kontakt/predistribuce/zakaznicke-centrum-pre/">Zákaznické centrum PRE</a>, kde s vámi uzavřeme následné smlouvy nebo kontaktujte vašeho dodavatele elektřiny.</li>
+</ul></dd>
+							<dt><strong>Připojení lokální distribuční soustavy</strong></dt>
+			<dd><h4><strong>Jak se připojit,&nbsp;pokud ještě neexistuje odběrné místo?</strong></h4>
+<table>
+<tbody>
+<tr>
+<td>
+<p>Lokální distribuční soustavu (dále jen "<strong>LDS</strong>") připojujeme k distribuční soustavě PREdistribuce na základě Smlouvy o připojení.</p>
+<ul>
+<li>Jste-li ve fázi plánování LDS a nejste si jisti se všemi potřebnými náležitostmi, můžete se poradit s oddělením&nbsp;<a href="/cs/kontakt/predistribuce/rozvoj-a-obnova-vnnn/">Rozvoj a obnova sítí</a> v jeho konzultačních hodinách.</li>
+<li>Pro připojení k distribuční soustavě musí LDS splňovat&nbsp;<a href="/Files/vn/lds-technicke-podminky-pripojeni/">Technickém podmínky připojení&nbsp;<img src="/Files/ikony/doc-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (187&nbsp;kB).</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Vyplňte&nbsp;<a href="/Files/vn/zadost-o-pripojeni-lds/">Žádost o připojení LDS&nbsp;<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (566 kB).</li>
+<li>Vyplněný formulář odevzdejte nebo zašlete spolu s níže uvedenými podklady na oddělení <a href="/cs/kontakt/predistribuce/pristup-k-siti/">Přístup k síti</a>.
+<ul>
+<li>Situační plánek umístění objektu v měřítku 1 : 500 nebo 1 : 1000, obsahující názorné a jednoznačné umístění pozemku, tj.: s katastrálními čísly pozemků a názvy minimálně dvou sousedních ulic nebo uvedením čísla popisného sousedních objektů.</li>
+<li>Pokud připojované zařízení obsahuje náhradní zdroj, je třeba doložit také&nbsp;<a href="/Files/vn/dotaznik-o-pripojeni-nze/">Dotazník o připojení náhradního zdroje elektřiny&nbsp;<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (118 kB).</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li>Do 60 dnů vám zašleme návrh <em>Smlouvy o smlouvě budoucí o připojení (dále jen „<b>SoSB</b>“).</em> Ve SoSB je uveden váš měrný podíl na nákladech spojených s připojením a zajištěním požadovaného příkonu nebo výkonu, návrh termínů připojení a další vzájemné koordinace. Platnost tohoto návrhu SoSB je 90 dní.</li>
+<li>Poté, co svým podpisem potvrdíte souhlas s&nbsp;návrhem SoSB a zašlete nám jej zpět, uhradíte zálohu (50 % podílu na oprávněných nákladech), zahájíme práce na příslušných úpravách sítě. Celková částka podílu na oprávněných nákladech musí být uhrazena nejpozději po realizaci stavby, jinak nemůže být dán souhlas s&nbsp;uvedením do provozu.</li>
+<li>Před uvedením zařízení do provozu (jedná-li se o zprovoznění nové TS) se obraťte na oddělení <a href="/cs/kontakt/predistribuce/pristup-k-siti/">Přístup k síti</a>.
+<ul>
+<li>Předložte zde vyplněný formulář&nbsp;<a href="/Files/vn/podklad-pro-uzavreni-smlouvy-vn/">Podklad k uzavření smlouvy o připojení a smlouvy o distribuci&nbsp;<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (595 kB) a platnou revizní zprávu na VN část technologického zařízení ve Vašem vlastnictví.</li>
+<li><span>Je-li součástí LDS <i>Významný uživatel distribuční soustavy </i>(ve smyslu <a href="/Files/legislativa/ppds-priloha-1/">PPDS Příloha č. 1&nbsp;<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a>&nbsp;(437 kB), <span>postupujte podle normy PN <a href="/cs/potrebuji-zaridit/spolupracujici-firmy/podnikove-normy/podnikove-normy/koncepce-rozvoj-a-planovani/ka-508/" target="_blank">KA 508 </a>(vč. <a href="https://www.predistribuce.cz/cs/potrebuji-zaridit/vyrobci/dokumenty-ke-stazeni/#KA508" target="_blank">samostatných příloh</a>)</span></span><span>.</span></li>
+</ul>
+</li>
+<li>Poté s vámi uzavřeme <em>Smlouvu o připojení</em>.</li>
+</ul>
+<p>&nbsp;</p>
+<h4><strong>Jak provést změnu OM na LDS nebo ve stávající LDS?</strong></h4>
+<p><em>(změna v již existujícím odběrném místě)</em></p>
+<p>V&nbsp;případě vzniku LDS v&nbsp;odběrném místě, změny provozovatele LDS, rezervovaného příkonu nebo výkonu, připojení výrobny či akumulace nebo poskytování služeb výkonové rovnováhy:</p>
+<ul>
+<li>Vyplňte&nbsp;<a href="/Files/vn/zadost-o-pripojeni-lds/">Žádost o připojení LDS&nbsp;<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (566 kB).</li>
+<li>Vyplněný formulář odevzdejte nebo zašlete spolu s níže uvedenými podklady na oddělení&nbsp;<a href="/cs/kontakt/predistribuce/pristup-k-siti/">Přístup k síti</a> .
+<ul>
+<li>Pokud připojované zařízení obsahuje náhradní zdroj, je třeba doložit také&nbsp;<a href="/Files/vn/dotaznik-o-pripojeni-nze/">Dotazník o připojení náhradního zdroje elektřiny&nbsp;<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (118 kB).</li>
+<li><span>Je-li součástí LDS <i>Významný uživatel distribuční soustavy </i>(ve smyslu <a href="/Files/legislativa/ppds-priloha-1/">PPDS Příloha č. 1&nbsp;<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a>&nbsp;(437 kB), postupujte podle normy PN&nbsp;<a href="/cs/potrebuji-zaridit/spolupracujici-firmy/podnikove-normy/podnikove-normy/koncepce-rozvoj-a-planovani/ka-508/" target="_blank">KA 508</a> (vč. <a href="https://www.predistribuce.cz/cs/potrebuji-zaridit/vyrobci/dokumenty-ke-stazeni/#KA508" target="_blank">samostatných příloh</a>)</span><span>.</span></li>
+</ul>
+</li>
+</ul></dd>
+							<dt><strong>Krátkodobé připojení</strong></dt>
+			<dd><h4><strong>Připojení k síti na hladině NN</strong></h4>
+<ul>
+<li>Vyplňte&nbsp;<a href="/Files/nn/f2-zadost-o-pripojeni/">Žádost o připojení z distribuční sítě PREdistribuce, a. s., na hladině NN&nbsp;<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a>&nbsp;(544&nbsp;kB), ve které vyberte možnost&nbsp;<b>Krátkodobé připojení</b>.</li>
+<li>Vyplněný formulář odevzdejte nebo zašlete spolu s níže uvedeným plánkem na <a href="/cs/kontakt/predistribuce/zakaznicke-centrum-pre/">Zákaznické centrum PRE</a>.
+<ul>
+<li>Situační plánek umístění objektu v měřítku 1 : 500 nebo 1 : 1000, obsahující názorné a jednoznačné umístění pozemku, tj.: s katastrálními čísly pozemků a&nbsp;názvy minimálně dvou sousedních ulic nebo uvedením čísla popisného sousedních objektů.</li>
+</ul>
+</li>
+<li>Vaši žádost posoudíme a do 30 dní vám zašleme&nbsp;<i>Smlouvu o krátkodobém připojení</i>. Standardně se smlouva uzavírá na dobu jednoho roku.</li>
+<li>Po obdržení Smlouvy o krátkodobém připojení se obraťte na <a href="/cs/kontakt/elektroinstalacni-firmy/">revizního technika</a>, který zkontroluje a&nbsp;v případě potřeby zajistí technickou způsobilost vašeho odběrného místa a&nbsp;vystaví vám pro nás na originálním formuláři&nbsp;<a href="/Files/nn/f3-podklady-pro-uzavreni-smlouvy/">Podklady pro uzavření smlouvy na hladině NN&nbsp;<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a>&nbsp;(595 kB). Tento podklad je platný 3 měsíce.</li>
+<li>Navštivte <a href="/cs/kontakt/predistribuce/zakaznicke-centrum-pre/">Zákaznické centrum PRE</a>, kde s vámi uzavřeme následné smlouvy.</li>
+</ul>
+<h4><strong>Připojení k síti na hladině VN</strong></h4>
+<ul>
+<li>Vyplňte&nbsp;<a href="/Files/vn/f7-zadost-o-pripojeni-vn/">Žádost o připojení z distribuční sítě PREdistribuce, a. s., na hladině VN&nbsp;<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a>&nbsp;(551&nbsp;kB), ve které vyberte možnost&nbsp;<strong>Krátkodobé připojení</strong>.</li>
+<li>Do 60 dnů vám zašleme&nbsp;<i>Podmínky připojení krátkodobého odběru</i>&nbsp;k odsouhlasení a podpisu. Pokud jste s námi již konzultovali technické řešení a byl vypracován technicko-ekonomický návrh stavby (TENS) můžeme vám zaslat přímo&nbsp;<i>Smlouvu o krátkodobém připojení</i>. Standardně se smlouva uzavírá na dobu jednoho roku.</li>
+<li>Než uvedete zařízení do provozu, obraťte se na oddělení <a href="/cs/kontakt/predistribuce/pristup-k-siti/">Přístup k síti</a>. Předložte zde vyplněný formulář&nbsp;<a href="/Files/vn/podklad-pro-uzavreni-smlouvy-vn/">Podklad k uzavření smlouvy o připojení a smlouvy o distribuci&nbsp;<img src="/Files/ikony/pdf-ikona/" alt="" width="19" height="22" align="absmiddle" /></a> (595&nbsp;kB) a platnou revizní zprávu na VN část technologického zařízení.</li>
+</ul></dd>
+							<dt><strong>Připojení zařízení pro ukládání elektřiny (baterie)</strong></dt>
+			<dd><h2>Připojení baterie, bateriového úložiště, zařízení pro ukládání elektřiny&nbsp;(ZUE)</h2>
+<p style="text-align: justify;">Dne 31.&nbsp;3.&nbsp;2025 byla ve Sbírce zákonů zveřejněna novela zákona č.&nbsp;458/2000&nbsp;Sb., (energetický zákon), která mj.&nbsp;vymezuje nové pojmy:</p>
+<p style="text-align: justify;"><span style="text-decoration: underline;"><b>ukládání energie v elektrizační soustavě </b></span> dle §&nbsp;2 odst.&nbsp;2, písm.&nbsp;a) bod&nbsp;27:</p>
+<p style="text-align: justify;"><i>odložení konečného užití elektřiny na pozdější okamžik, než byla elektřina vyrobena, nebo přeměna elektřiny na takovou formu energie, kterou lze ukládat, uložení takové energie a následná zpětná přeměna takové energie na elektřinu nebo použití jako jiný nosič energie</i></p>
+<p style="text-align: justify;"><span style="text-decoration: underline;"><b>zařízení pro&nbsp;ukládání energie </b></span> dle §&nbsp;2 odst.&nbsp;2, písm.&nbsp;a) bod&nbsp;28:</p>
+<p style="text-align: justify;"><i>zařízení sloužící pro&nbsp;ukládání energie, včetně všech nezbytných zařízení</i></p>
+<p style="text-align: justify;"><span style="text-decoration: underline;"><b>zařízení pro&nbsp;ukládání elektřiny</b></span>&nbsp;dle §&nbsp;2 odst.&nbsp;2, písm.&nbsp;a) bod&nbsp;29:</p>
+<p style="text-align: justify;"><i>zařízení pro&nbsp;ukládání energie, které umožňuje odložení konečného užití elektřiny na&nbsp;pozdější okamžik, než byla elektřina vyrobena, nebo přeměnu elektřiny na takovou formu energie, kterou lze ukládat, uložení takové energie a&nbsp;následnou zpětnou přeměnu uložené energie na elektřinu, a&nbsp;to v&nbsp;jednom předávacím místě nebo více předávacích místech jednoho odběrného místa, výrobny elektřiny nebo zařízení pro ukládání energie; přečerpávací vodní elektrárna není zařízením pro ukládání elektřiny.</i></p>
+<p style="text-align: justify;">Žádosti o připojení zařízení pro ukládání elektřiny (ZUE) přijímá PREdistribuce, a. s., od 19.9.2025 od&nbsp;8:00.</p></dd>
+			</dl>
+
+
+	
+
+</div>
+
+</div>
+
+<div id="content-right" class="content-right">
+	<div id="panel_Layouts_page_subpage-2col_submenu" class="panel_Components_layout_submenu" >	<ul id="nav-menu">
+			<li class="active">
+				<a  href="/cs/potrebuji-zaridit/zakaznici/" >Zákazníci</a>
+	<ul >
+			<li class="open">
+				<a  href="/cs/potrebuji-zaridit/zakaznici/pripojeni-k-distribucni-soustave/" >Připojení k distribuční soustavě</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/pripojeni-dobijeci-stanice-pro-elektromobil/" >Připojení dobíjecí stanice pro elektromobil</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/kratkodoby-odber/" >Krátkodobý odběr pro kulturní akci</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/zasilani-informaci-o-preruseni-dodavky-elektriny/" >Zasílání informací o přerušení dodávky elektřiny</a>
+			</li>
+			<li >
+				<a target="_blank" href="/cs/potrebuji-zaridit/zakaznici/samoodecet-elektromeru/" >Samoodečet elektroměru</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/platnost-elektromeru/" >Platnost elektroměru</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/sdileni-elektriny/" >Sdílení elektřiny</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/uzavreni-smlouvy-o-distribuci/" >Uzavření smlouvy o zajištění služby distribuční soustavy</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/zmena-smlouvy/" >Změna smlouvy</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/informace-o-existenci-siti/" >Informace o existenci sítí</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/vyjadreni-k-projektove-dokumentaci/" >Vyjádření k projektové dokumentaci</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/souhlas-se-zahajenim-vykopovych-praci/" >Souhlas se zahájením výkopových prací</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/prelozka-energetickeho-zarizeni/" >Přeložka energetického zařízení</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/vytyceni-kabelovych-tras/" >Vytyčení kabelových tras</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/servisni-prace-v-siti/" >Servisní práce v síti</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/zmena-rezervovaneho-prikonu/" >Změna hodnoty hlavního jističe/ rezervovaného příkonu</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/zmena-rezervovane-kapacity/" >Změna rezervované kapacity</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/preruseni-nebo-obnoveni-distribuce-elektriny/" >Přerušení nebo obnovení distribuce elektřiny</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/stav-hdo/" >HDO a TOU tabulky</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/profily-spotreby/" >Profily spotřeby</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/zkusebni-provoz-energetickeho-zarizeni/" >Zkušební provoz energetického zařízení</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/reklamace/" >Reklamace</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/dokumenty-ke-stazeni/" >Dokumenty ke stažení</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/zakaznici/prelet-uas/" >Přelet UAS (bezpilotního letu)</a>
+			</li>
+	</ul>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/vyrobci/" >Výrobci</a>
+			</li>
+			<li >
+				<a  href="/cs/potrebuji-zaridit/spolupracujici-firmy/" >Spolupracující firmy</a>
+			</li>
+	</ul>
+</div>
+</div>
+
+
+        </div>
+    </section>
+
+    <footer>
+        
+        <div class="in footercontent">
+            <div id="panel_Layouts_page_footer" class="panel_Components_layout_footer" ><ul class="submenus c">
+	<li class="st">
+		<h3>Potřebuji zařídit</h3>
+		<ul>
+			<li><a href="/cs/potrebuji-zaridit/zakaznici/pripojeni-k-distribucni-soustave/">Připojení k distribuční síti</a></li>
+			<li><a href="/cs/potrebuji-zaridit/vyrobci/pripojeni-vyrobny-k-distribucni-soustave/">Připojení výrobny</a></li>
+			<li><a href="/cs/potrebuji-zaridit/spolupracujici-firmy/podnikove-normy/">Podnikové normy</a></li>
+		</ul>
+	</li>
+	<li class="nd">
+		<h3>Distribuční síť</h3>
+		<ul>
+			<li><a href="/cs/distribucni-sit/stav-distribucni-site/">Stav distribuční sítě</a></li>
+			<li><a href="/cs/distribucni-sit/ceny/">Ceny</a></li>
+			<li><a href="/cs/distribucni-sit/dotacni-projekty/">Dotační projekty</a></li>
+		</ul>
+	</li>
+	<li class="rd">
+		<h3>O společnosti</h3>
+		<ul>
+			<li><a href="/cs/o-spolecnosti/o-nas/">O nás</a></li>
+			<li><a href="/cs/o-spolecnosti/vyrocni-zpravy/">Výroční zprávy</a></li>
+			<li ><a href="https://www.pre.cz/cs/profil-spolecnosti/dalsi-aktivity-pre/kultura-pre/muzeum-pre/" target="_blank">Muzeum PRE</a></li>
+		</ul>
+
+	</li>
+	<li class="th last">
+		<h3>Kontakty</h3>
+		<ul>
+			<li class="number desktopVersion"><a class="tooltip" href="/cs/kontakt/hlaseni-poruchy/" title="Volání je zpoplatněno dle ceníku Vašeho poskytovatele telefonních služeb.">800 823 823</a></li>
+			<li class="number mobileVersion"><a href="tel:800 823 823">800 823 823</a></li>
+			<li class="no-bullet"><a class="ico warning-white" href="/cs/kontakt/hlaseni-poruchy/">Hlášení poruch</a></li>
+			<li class="no-bullet"><a class="ico envelope-white" href="/cs/kontakt/predistribuce/">Kontaktní formulář</a></li>
+
+		</ul>
+
+
+	</li>
+</ul>
+<ul class="bottom-logos c">
+	<li class="pre"><a href="https://www.pre.cz/" target="_blank" title="PRE"><span>PRE</span></a></li>
+	<li class="count"><a href="https://www.pre.cz/preenergo/" target="_blank" title="PREenergo"><span>PREenergo</span></a></li>
+	<li class="count"><a href="http://www.pre.cz/preds/" target="_blank" title="PRE distribuční služby"><span>PRE distribuční služby</span></a></li>
+	<li class="zakaznicka"><a href="https://www.prezakaznicka.cz/cs/" target="_blank" title="PREzákaznická"><span>PREzákaznická</span></a></li>
+	<li class="servisni"><a href="https://www.preservisni.cz/cs/" target="_blank" title="PREservisní"><span>PREservisní</span></a></li>
+	<li class="netcom"><a href="https://www.prenetcom.cz/cs/" target="_blank" title="PREnetcom"><span>PREnetcom</span></a></li>
+	<li class="kormak"><a href="https://www.kormak.cz/cs/" target="_blank" title="Kormak"><span>KORMAK</span></a></li>
+	<li class="voltcom right"><a href="http://www.voltcom.cz" target="_blank" title="VOLTCOM"><span>VOLTCOM</span></a></li>
+</ul>
+<div id="footer">
+	<div class="pull-right">
+					<a class="fullweb" href="/cs/potrebuji-zaridit/zakaznici/pripojeni-k-distribucni-soustave/?fullweb=1">Zobrazit plnou verzi webu</a>
+				<div class="whiteText">
+			<a title="Nastavení cookies" href="javascript:CookieConsent.renew();">Nastavení cookies</a><a title="Technická pomoc" href="https://www.pre.cz/cs/zapati/technicka-pomoc/" target="_blank">Technická pomoc</a> <a title="Ochrana osobních údajů a internetových stránek" href="/cs/zapati/ochrana-osobnich-udaju-a-internetovych-stranek/" target="_blank">Ochrana osobních údajů a internetových stránek</a>
+		</div>
+	</div>
+	<div class="pull-left">© 2026 PREdistribuce, a. s.</div>
+</div>
+</div>
+        </div>
+    </footer>
+</div>
+
+<div id="panel_Layouts_page_krize" class="panel_Components_layout_krizova-informace" ></div>
+
+	</body>
+</html>

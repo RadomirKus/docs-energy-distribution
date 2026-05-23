@@ -1,0 +1,9 @@
+# Local Python environment
+.venv/
+
+# MkDocs build output
+site/
+/tmp/docs-energy-distribution-site/
+
+# OS/editor noise
+.DS_Store

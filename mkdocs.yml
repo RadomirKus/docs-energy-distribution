@@ -1,0 +1,38 @@
+site_name: Distribuce elektřiny v Česku
+site_description: Praktická wiki o zařízeních distribuční soustavy v České republice.
+docs_dir: wiki
+site_dir: /tmp/docs-energy-distribution-site
+
+theme:
+  name: material
+  language: cs
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Mapa wiki: index.md
+  - Český úvod: cs/index.md
+  - Cesta elektřiny: cs/cesta-elektriny.md
+  - Vedení a kabely: cs/vedeni-a-kabely.md
+  - Transformovny: cs/transformovny.md
+  - Měření a přípojky: cs/mereni-a-pripojky.md
+  - Jištění a ochrany: cs/jisteni-a-ochrany.md
+  - Uzemnění a bezpečnost: cs/uzemneni-a-bezpecnost.md
+  - Reference:
+      - Zdroje: references/sources.md
+      - Obrázky: references/images.md
+      - Claim notes: claims/cesta-elektriny.md
+      - Log: log.md

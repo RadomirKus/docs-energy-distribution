@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Informace pro vyj&#225;dřen&#237;</title>
+
+    <link href='/Content/vendors/icon-font.min.css?v=8aec678740' rel='stylesheet' type='text/css' />
+    <link href='/Content/giant/css/main.css?v=e317fbaa32' rel='stylesheet' type='text/css' />
+
+    <link href="/Content/cadstudio/main.css" rel="stylesheet"/>
+
+
+<link href='/Content/extern_styles/CEPS/css/main.css?v=b198a7726b' rel='stylesheet' type='text/css' />
+    <script type="text/javascript">
+//<![CDATA[
+window["_tsbp_"] = { ba : "X-TS-BP-Action", bh : "X-TS-AJAX-Request"};
+//]]>
+</script><script type="text/javascript" src="/TSbd/080a9c42e8ab20003ab5fc600970a0fc2cafebe5a86b64410b9692006c3257ed8ddb973a1aa26122?type=2"></script><script type='text/javascript' src='/Scripts/jquery.min.js?v=a0eaa20c08'></script>
+    <script type='text/javascript' src='/Scripts/jquery-ui.min.js?v=0ca8fad023'></script>
+
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+
+    <script src="/Scripts/jquery.validate.js"></script>
+<script src="/Content/cadstudio/validator.js"></script>
+
+
+    <!--[if IE 9]>
+    <script src="~/Content/giant/js/matchMedia.min.js"></script>
+    <script src="~/Content/giant/js/matchMedia.addListener.min.js"></script>
+    <link type="text/css" rel="stylesheet" href="~/Content/giant/css/main.css" />
+    <![endif]-->
+</head>
+<body>
+    <script>
+        var idDocument= 1;
+        var urlRuian = 'https://app.twigis.eu/RuianServicePG_FME/data/';
+        var controllerPath = '/Zadost/';
+        var argisRestUrl = 'https://ags.cuzk.cz/arcgis/rest/services/RUIAN/Vyhledavaci_sluzba_nad_daty_RUIAN/MapServer/';
+
+var applicationPath="/";    </script>
+    <header id="main-header">
+        <div class="logo">
+            <a href="http://vp.ceps.cz/">
+                    <img src="/Content/extern_styles/CEPS/img/logo.png" alt="" width="248" height="79">
+            </a>
+        </div>
+        <div class="info">
+            <strong>
+                Vyjadřovac&#237; port&#225;l
+                <small>Ž&#225;dost o vyj&#225;dřen&#237;</small>
+            </strong>
+        </div>
+
+
+            <div class="toggle" data-toggle="#main-header"></div>
+
+    </header>
+
+        <nav>
+            <ul>
+                    <li>
+                        <a href="http://vp.ceps.cz/Admin/VP/Login" class="useLoginIcon">Přihl&#225;šen&#237;</a>
+                    </li>
+                        <li>
+                            <a href="http://vp.ceps.cz/Admin/VP/Registration">Registrace</a>
+                        </li>
+            </ul>
+        </nav>
+    <div class="steps-wrap">
+        <ul class="steps">
+            <li class="current">
+                <div class="step">
+                    <span>&#218;vod</span>
+                </div>
+            </li>
+            <li class="">
+                <div class="step">
+                    <span>Identifikačn&#237; &#250;daje</span>
+                </div>
+            </li>
+            <li class="">
+                <div class="step">
+                    <span>Důvod ž&#225;dosti</span>
+                </div>
+            </li>
+            <li class="">
+                <div class="step">
+                    <span>Z&#225;jmov&#233; &#250;zem&#237;</span>
+                </div>
+            </li>
+            <li class="">
+                <div class="step">
+                    <span>Ověřen&#237; uživatele a forma doručen&#237;</span>
+                </div>
+            </li>
+            <li class="">
+                <div class="step">
+                    <span>Rekapitulace a odesl&#225;n&#237;</span>
+                </div>
+            </li>
+        </ul>
+    </div>
+    <div class="alert error content" style=display:none;>
+        
+    </div>
+
+    <div class="alert error content" id="div-layout-error" style="display:none;"></div>
+
+    <!-- The Modal -->
+    <div id="myModal" class="modal">
+        <!-- Modal content -->
+        <div class="modal-content"></div>
+    </div>
+
+    
+
+
+
+<main>
+    <div class="content">
+        <h1>Informace pro vyj&#225;dřen&#237;</h1>
+
+        <p class="padded">
+            <p>Vážený žadateli,<br /><br />nacházíte se na vyjadřovacím portálu společnosti ČEPS, a.s., (dále jen „ČEPS“), prostřednictvím kterého můžete podat žádost o:</p><ul style="color: black; font-size: 15px; list-style-type: circle;"><li><b>sdělení o poloze technické infrastruktury</b> podle § 168 zákona č. 283/2021 Sb., stavební zákon (dále jen „stavební zákon“) , která je vlastněná a provozovaná ČEPS.</li><li><b>vyjádření vlastníka veřejné technické infrastruktury</b> podle § 180 a § 181 stavebního zákona.</li><li><b>souhlas s činností v ochranném pásmu</b> podle § 46 odst. 11 zákona č. 458/2000 Sb., energetický zákon.</li></ul><p>Tento vyjadřovací portál zároveň slouží pro podávání žádostí k souhlasu s činností v ochranných pásmech technické infastruktury ČEPS spočívající v <b>provozu bezpilotního letadla</b>. <br /><br />Dokumenty vydávané vyjadřovacím portálem (dále jen „Dokumenty“) jsou vydávány v elektronické podobě a zdarma a plnohodnotně nahrazují dokumenty ve fyzické (papírové) podobě.<br /><br />Podáním žádosti o vydání Dokumentů žadatel potvrzuje, že informace v těchto dokumentech použije pouze pro účely, pro které jsou ze strany ČEPS vydávané.<br /><br />Žadatelům, kteří si ve vyjadřovacím portálu založí účet (zaregistrují se) umožní vyjadřovací portál podávat zjednodušeným způsobem žádosti o vydání dokumentů vydávaných vyjadřovacím portálem bez nutnosti opakovaného vyplňování kontaktních údajů a označit zájmové území o větší maximální ploše až 20 km2 pomocí až 10-ti zadanými polygony.</p><style type="text/css">.tg_index  {border-collapse:collapse;border-spacing:0; width: 70%;margin-bottom:5px;} .tg_index td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;word-break:normal;} .tg_index th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;} .tg_index .tg_index-c8uq{background-color:rgb(238,192,176);border-color:#ffffff;font-weight:bold;text-align:center;vertical-align:top} .tg_index .tg_index-iqbd{background-color:rgb(191,42,52);border-color:#ffffff;font-weight:bold;text-align:left;vertical-align:top} .tg_index .tg_index-wbky{background-color:rgb(191,42,52);border-color:#ffffff;color:#ffffff;text-align:center;vertical-align:top} .tg_index .tg_index-60r8{background-color:rgb(191,42,52);border-color:#ffffff;color:#ffffff;font-weight:normal;text-align:left;vertical-align:top} .tg_index .tg_index-iri6{background-color:rgb(231,105,83);border-color:#ffffff;font-weight:bold;text-align:center;vertical-align:top}</style><table class="tg_index"><thead><tr><th class="tg_index-iqbd"></th><th class="tg_index-wbky">Neregistrovaný</th><th class="tg_index-wbky">Registrovaný</th><th class="tg_index-wbky">Registrovaný PLUS*</th></tr></thead><tbody><tr><td class="tg_index-60r8">Max. velikost zájmového území</td><td class="tg_index-iri6">10 km2</td><td class="tg_index-iri6">20 km2</td><td class="tg_index-iri6">50 km2</td></tr><tr><td class="tg_index-60r8">Max. počet polygonů</td><td class="tg_index-c8uq">5</td><td class="tg_index-c8uq">10</td><td class="tg_index-c8uq">50</td></tr><tr><td class="tg_index-60r8">Uložené identifikační údaje</td><td class="tg_index-iri6">NE</td><td class="tg_index-iri6">ANO</td><td class="tg_index-iri6">ANO</td></tr><tr><td class="tg_index-60r8">Přehled stavu žádosti</td><td class="tg_index-c8uq">NE</td><td class="tg_index-c8uq">ANO</td><td class="tg_index-c8uq">ANO</td></tr></tbody></table><span style="font-size:10px; font-style:italic;">* o navýšení limitu pro max. velikost zájmového území je možné požádat na emailu zavadilova@ceps.cz. Požadavek o navýšení musí být odůvodněn.</span><br /><p>Žádosti zaslané e-mailem, datovou schránkou či poštou již nejsou akceptovány.<br /><br />Kontaktní osobou je Bc. Markéta Zavadilová<br />tel.: +420 511 105 621<br />e-mail: zavadilova@ceps.cz</p><br /><div class="row div-panel-tutorials"><div class="col div-w-70p"><div class="div-header"><span>Videonávod</span></div><iframe width="420" height="315" src="https://www.youtube.com/embed/42NDlWqWZJk" allowfullscreen></iframe></div><div class="col div-w-30p"><div class="div-header"><span>Ke stažení</span></div><a href="/Content/extern_styles/CEPS/navod.pdf" target="_blank">Vyjadřovací portál návod</a><hr /></div></div>
+        </p>
+
+        <p class="padded">
+            Podporované prohlížeče: Internet Explorer (verze 10 a vyšší), Google Chrome a Mozilla Firefox, Edge.
+        </p>
+
+<form action="/" class="form-signin" method="post"><input name="__RequestVerificationToken" type="hidden" value="HOYY9US78Og9EmQpZt_g0WRhW7xrsZNExt9e0zk7Y5-M5svZQO-IC5RPjMTwflm7mlx_kP-fKHJCfU2Lv1JcmKPvrY1KTCX-zT0YC8-bTaQ1" /><input data-val="true" data-val-required="The CadastralExist field is required." id="hideExistCadastral" name="CadastralExist" type="hidden" value="False" />                <div class="bordered" style=display:none;>
+                    <div class="alert warning" id="div-cadastral-warning" style="display:block;">
+                        
+                    </div>
+                    <div class="alert error" id="div-cadastral-error" style="display:none;">
+                        
+                    </div>
+                    <div class="alert success" id="div-cadastral-success" style="display:none;">
+                        
+                    </div>
+<input data-val="true" data-val-number="The field SelectedCadastral must be a number." data-val-required="The SelectedCadastral field is required." id="hideIDCadastral" name="SelectedCadastral" type="hidden" value="0" />                </div>
+                <div class="buttons">
+                    <input type="submit" class="btn" value="Vytvořit novou žádost" disabled="disabled" id="btn-next">
+                </div>
+                <div class="row">
+                        <div class=row>
+                            <a class="btn simple" href="/Zadost/ResponseNumberOriginal?Length=6" style="min-width:260px" type="button">Nav&#225;zat na předchoz&#237; ž&#225;dost</a>
+                        </div>
+                        <div class=row>
+                            <a class="btn simple" href="/Works/ChoiceEntry?Length=5" style="min-width:260px" type="button">Ozn&#225;mit pr&#225;ce v OP</a>
+                        </div>
+
+                </div>
+</form>    </div>
+
+    <script src="/Content/cadstudio/index.js"></script>
+
+
+</main>
+
+
+    <footer>
+        <div class="in">
+            <p>
+                &copy; 2026 - <a href="http://www.ceps.cz" target="_blank" title="ČEPS, a. s.">ČEPS, a. s.</a>
+            </p>
+            <p>
+                <a href="https://www.arkance-systems.cz/reseni/gis-a-sprava-majetku" class="gis" target="_blank" rel="noopener noreferrer">GIS Technologie <img src="/Content/giant/img/arkance-systems.png" alt="Arkance Systems" target="_blank" width="68" height="22" rel="noopener noreferrer"></a>
+            </p>
+        </div>
+    </footer>
+
+    <div id="myNav" class="overlay">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()"></a>
+        <div class="overlay-content">
+            <h1>Zvolte jazyk</h1>
+            <img src="/Content/cadstudio/images/flags/cs-CZ.png" class="img-change-localization" onclick="setLocalWeb(1)" alt="Česky" />
+            <img src="/Content/cadstudio/images/flags/sk-SK.png" class="img-change-localization" onclick="setLocalWeb(2)" alt="Slovenský" />
+            <img src="/Content/cadstudio/images/flags/en-US.png" class="img-change-localization" onclick="setLocalWeb(3)" alt="English" />
+        </div>
+    </div>
+
+    <script src="/Content/cadstudio/all.js"></script>
+
+
+    <script type='text/javascript' src='/Content/giant/js/app.js?v=2decfda6df'></script>
+
+
+    <script>
+        var ResourcesJSAll = {
+            charsLeft: 'Zbývá znaků'
+        };
+    </script>
+
+
+    <script type="text/javascript">
+        //session end
+        var sessionTimeoutWarning = 20 - 1;
+
+        var sTimeout = parseInt(sessionTimeoutWarning) * 60 * 1000;
+        setTimeout('SessionEnd()', sTimeout);
+
+        function SessionEnd() {
+            window.location = "/Zadost/RemoteLogout";
+        }
+    </script>
+
+    <!-- Cookie Consent by FreePrivacyPolicy.com https://www.FreePrivacyPolicy.com -->
+    <!--<script type="text/javascript" src="//www.freeprivacypolicy.com/public/cookie-consent/4.1.0/cookie-consent.js" charset="UTF-8"></script>
+    <script type="text/javascript" charset="UTF-8">
+        document.addEventListener('DOMContentLoaded', function () {
+            cookieconsent.run({ "notice_banner_type": "simple", "consent_type": "express", "palette": "light", "language": "cs", "page_load_consent_levels": ["strictly-necessary"], "notice_banner_reject_button_hide": false, "preferences_center_close_button_hide": false, "page_refresh_confirmation_buttons": false, "website_name": "https://vportal.distep.cz/" });
+        });
+    </script>-->
+    <!--  https://www.googletagmanager.com/gtag/js?id=G-GX6GHEP54D -->
+    <!--<script type="text/plain" data-cookie-consent="tracking" async src=" https://www.googletagmanager.com/gtag/js?id=G-GX6GHEP54D"></script>
+    <script type="text/plain" data-cookie-consent="tracking"> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-GX6GHEP54D'); </script>-->
+    <!-- end of  https://www.googletagmanager.com/gtag/js?id=G-GX6GHEP54D-->
+    <!--<noscript>Cookie Consent by <a href="https://www.freeprivacypolicy.com/">Free Privacy Policy Generator</a></noscript>-->
+    <!-- End Cookie Consent by FreePrivacyPolicy.com https://www.FreePrivacyPolicy.com -->
+    <!-- Below is the link that users can use to open Preferences Center to change their preferences. Do not modify the ID parameter. Place it where appropriate, style it as needed. -->
+    <!--<a href="#" id="open_preferences_center">Update cookies preferences</a>-->
+
+</body>
+</html>
